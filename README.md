@@ -5,6 +5,7 @@ Minimum quality guidelines for maintainable GitHub projects, edited for Java Mav
 Full guidelines can be found [bare-minimum-github-repo](https://github.com/fugerit79/bare-minimum-github-repo) project.
 
 [![Keep a Changelog v1.1.0 badge](https://img.shields.io/badge/changelog-Keep%20a%20Changelog%20v1.1.0-%23E05735)](CHANGELOG.md)
+[![GitHub pages](https://img.shields.io/badge/GitHub-PAGES-%233557E0)](https://bareminimumjavamaven.fugerit.org/)
 
 ## Requirements
 

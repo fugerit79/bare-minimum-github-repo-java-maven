@@ -6,6 +6,11 @@ Full guidelines can be found [bare-minimum-github-repo](https://github.com/fuger
 
 [![Keep a Changelog v1.1.0 badge](https://img.shields.io/badge/changelog-Keep%20a%20Changelog%20v1.1.0-%23E05735)](CHANGELOG.md)
 
+## Requirements
+
+[![Java version](https://img.shields.io/badge/build%20on-java%2021+-%234400ED.svg?style=for-the-badge&logo=openjdk&logoColor=white)](https://universe.fugerit.org/src/docs/versions/java21.html)
+[![Apache Maven](https://img.shields.io/badge/Apache%20Maven-3.9.0+-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)](https://universe.fugerit.org/src/docs/versions/maven3_9.html)
+
 ## Quickstart
 
 Just run the project with : 

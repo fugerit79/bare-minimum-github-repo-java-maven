@@ -15,3 +15,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * publish GitHub pages
 * License
 * Code of conduct
+* Continuos integration
+* Code review

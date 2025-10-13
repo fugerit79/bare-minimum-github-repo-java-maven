@@ -8,7 +8,7 @@ This is the Java Maven edition of the [bare-minimum-github-repo](https://github.
 [![GitHub pages](https://img.shields.io/badge/GitHub-PAGES-%233557E0)](https://bareminimumjavamaven.fugerit.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](https://opensource.org/licenses/MIT)
 [![code of conduct](https://img.shields.io/badge/conduct-Contributor%20Covenant-purple.svg)](https://github.com/fugerit-org/fj-universe/blob/main/CODE_OF_CONDUCT.md)
-[![Contributing](https://img.shields.io/badge/guidelines-contributing-yelloy.svg)](CONTRIBUTING.md)
+[![Contributing](https://img.shields.io/badge/guidelines-contributing-yellow.svg)](CONTRIBUTING.md)
 
 [![CI workflow](https://github.com/fugerit79/bare-minimum-github-repo-java-maven/actions/workflows/ci.yml/badge.svg)](https://github.com/fugerit79/bare-minimum-github-repo-java-maven/actions/workflows/ci.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=fugerit79_bare-minimum-github-repo-java-maven&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=fugerit79_bare-minimum-github-repo-java-maven)

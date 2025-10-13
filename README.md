@@ -1,8 +1,8 @@
-# Base Minimum GitHub repo - Java Maven Edition
+# Bare Minimum GitHub repo - Java Maven Edition
 
-Minimum quality guidelines for maintainable GitHub projects, edited for Java Maven.
+Minimum quality guidelines for maintainable GitHub projects, with Java Maven-specific examples and configurations.
 
-Full guidelines can be found [bare-minimum-github-repo](https://github.com/fugerit79/bare-minimum-github-repo) project.
+This is the Java Maven edition of the [bare-minimum-github-repo](https://github.com/fugerit79/bare-minimum-github-repo) project, featuring:
 
 [![Keep a Changelog v1.1.0 badge](https://img.shields.io/badge/changelog-Keep%20a%20Changelog%20v1.1.0-%23E05735)](CHANGELOG.md)
 [![GitHub pages](https://img.shields.io/badge/GitHub-PAGES-%233557E0)](https://bareminimumjavamaven.fugerit.org/)
@@ -13,6 +13,11 @@ Full guidelines can be found [bare-minimum-github-repo](https://github.com/fuger
 [![CI workflow](https://github.com/fugerit79/bare-minimum-github-repo-java-maven/actions/workflows/ci.yml/badge.svg)](https://github.com/fugerit79/bare-minimum-github-repo-java-maven/actions/workflows/ci.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=fugerit79_bare-minimum-github-repo-java-maven&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=fugerit79_bare-minimum-github-repo-java-maven)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=fugerit79_bare-minimum-github-repo-java-maven&metric=coverage)](https://sonarcloud.io/summary/new_code?id=fugerit79_bare-minimum-github-repo-java-maven)
+
+> [!NOTE]
+> 🌍 **Universal principles**
+>
+> While this guide focuses on Java Maven projects, the core quality principles apply to any software project.
 
 ## Requirements
 

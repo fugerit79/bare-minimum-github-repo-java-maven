@@ -10,6 +10,10 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <fj-doc-version>8.16.9</fj-doc-version>
     <jacoco-plugin-version>0.8.14</jacoco-plugin-version>
+      <!-- formatter plugin -->
+      <mvn-formatter-plugin-version>2.29.0</mvn-formatter-plugin-version>
+      <fugerit-code-rules-version>0.1.1</fugerit-code-rules-version>
+      <format.skip>false</format.skip>
   </properties>
   <dependencyManagement>
     <dependencies>
@@ -84,6 +88,31 @@
                     <phase>prepare-package</phase>
                     <goals>
                         <goal>report</goal>
+                    </goals>
+                </execution>
+            </executions>
+        </plugin>
+        <plugin>
+            <groupId>net.revelc.code.formatter</groupId>
+            <artifactId>formatter-maven-plugin</artifactId>
+            <version>${mvn-formatter-plugin-version}</version>
+            <dependencies>
+                <dependency>
+                    <groupId>org.fugerit.java</groupId>
+                    <artifactId>fugerit-code-rules</artifactId>
+                    <version>${fugerit-code-rules-version}</version>
+                </dependency>
+            </dependencies>
+            <configuration>
+                <configFile>org/fugerit/java/coderules/eclipse-format.xml</configFile>
+                <skip>${format.skip}</skip>
+            </configuration>
+            <executions>
+                <execution>
+                    <id>format-sources</id>
+                    <phase>process-sources</phase>
+                    <goals>
+                        <goal>format</goal>
                     </goals>
                 </execution>
             </executions>

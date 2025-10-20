@@ -8,7 +8,7 @@
   <properties>
     <maven.compiler.release>21</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <fj-doc-version>8.16.9</fj-doc-version>
+    <fj-doc-version>8.17.0</fj-doc-version>
     <jacoco-plugin-version>0.8.14</jacoco-plugin-version>
       <!-- formatter plugin -->
       <mvn-formatter-plugin-version>2.29.0</mvn-formatter-plugin-version>
